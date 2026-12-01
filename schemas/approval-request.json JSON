@@ -1,0 +1,9 @@
+{
+  "action": "",
+  "reason": "",
+  "filesAffected": [],
+  "riskLevel": "LOW",
+  "rollbackPlan": "",
+  "approved": false,
+  "approvedBy": ""
+}
