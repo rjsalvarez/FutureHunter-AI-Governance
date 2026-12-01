@@ -1,0 +1,13 @@
+{
+  "name": "Future Hunter Agent",
+  "version": "1.0.0",
+  "owner": "Mario Rojas A. - Future Hunter Trading Lab",
+  "mode": "human-in-the-loop",
+  "requirements": {
+    "approvalBeforeWrite": true,
+    "backupBeforeModification": true,
+    "auditLogging": true,
+    "voiceNarration": true,
+    "rollbackSupport": true
+  }
+}
