@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0.0",
+  "recordType": "backup",
+
+  "timestamp": "",
+  "createdBy": "",
+
+  "project": {
+    "name": "",
+    "repository": "",
+    "branch": ""
+  },
+
+  "asset": {
+    "fileName": "",
+    "filePath": "",
+    "fileType": "",
+    "currentVersion": "",
+    "fileSize": 0,
+    "fileHash": ""
+  },
+
+  "backup": {
+    "backupId": "",
+    "backupFileName": "",
+    "backupPath": "",
+    "backupVersion": "",
+    "storageType": "local",
+    "verified": false
+  },
+
+  "reason": {
+    "requestedAction": "",
+    "description": "",
+    "riskLevel": "LOW"
+  },
+
+  "approval": {
+    "required": true,
+    "approved": false,
+    "approvedBy": "",
+    "approvalTimestamp": ""
+  },
+
+  "audit": {
+    "status": "CREATED",
+    "notes": ""
+  }
+}
