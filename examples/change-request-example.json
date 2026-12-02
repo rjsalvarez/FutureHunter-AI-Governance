@@ -1,0 +1,37 @@
+{
+  "requestId": "CR-20261201-001",
+
+  "timestamp": "2026-12-01T08:15:00",
+
+  "requestedBy": "Mario Rojas",
+
+  "project": {
+    "name": "FutureHunterIndicators",
+    "repository": "FutureHunter-AI-Governance",
+    "branch": "main"
+  },
+
+  "change": {
+    "title": "Agregar detección HH-HL-LH-LL",
+    "description": "Mejorar la estructura de mercado del indicador.",
+    "businessReason": "Mayor precisión operativa.",
+    "technicalReason": "Reducir falsas señales."
+  },
+
+  "impactAnalysis": {
+    "riskLevel": "MEDIUM",
+    "affectedFiles": [
+      "RenkoStructureLevel.cs"
+    ],
+    "affectedModules": [
+      "MarketStructure"
+    ],
+    "backwardCompatible": true
+  },
+
+  "approval": {
+    "required": true,
+    "status": "APPROVED",
+    "approver": "Mario Rojas"
+  }
+}
