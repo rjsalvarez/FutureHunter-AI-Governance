@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "requestType": "change",
+
+  "requestId": "",
+
+  "timestamp": "",
+
+  "requestedBy": "",
+
+  "project": {
+    "name": "",
+    "repository": "",
+    "branch": ""
+  },
+
+  "change": {
+    "title": "",
+    "description": "",
+    "businessReason": "",
+    "technicalReason": ""
+  },
+
+  "impactAnalysis": {
+    "riskLevel": "LOW",
+    "affectedFiles": [],
+    "affectedModules": [],
+    "backwardCompatible": true
+  },
+
+  "implementation": {
+    "proposedVersion": "",
+    "backupRequired": true,
+    "testingRequired": true,
+    "rollbackAvailable": true
+  },
+
+  "approval": {
+    "required": true,
+    "status": "PENDING",
+    "approver": "",
+    "approvalTimestamp": ""
+  },
+
+  "execution": {
+    "status": "NOT_STARTED",
+    "startedAt": "",
+    "completedAt": "",
+    "executedBy": ""
+  },
+
+  "rollback": {
+    "rollbackVersion": "",
+    "rollbackProcedure": ""
+  },
+
+  "audit": {
+    "createdAt": "",
+    "lastModifiedAt": "",
+    "notes": ""
+  }
+}
